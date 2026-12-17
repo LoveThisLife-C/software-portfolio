@@ -1,0 +1,5 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "crons": [{ "path": "/api/report", "schedule": "0 13 * * *" }]
+}
